@@ -1,38 +1,65 @@
-.App {
-  text-align: center;
+:root {
+  --carolina-blue: #4B9CD3;
+  --carolina-blue-dark: #3a7ca8;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.sidebar {
+  background-color: var(--carolina-blue) !important;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.btn-primary {
+  background-color: var(--carolina-blue) !important;
+  border-color: var(--carolina-blue) !important;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.btn-primary:hover {
+  background-color: var(--carolina-blue-dark) !important;
+  border-color: var(--carolina-blue-dark) !important;
+}
+
+.form-check-input:checked {
+  background-color: var(--carolina-blue) !important;
+  border-color: var(--carolina-blue) !important;
+}
+
+body {
+  background-color: #f8f9fa;
+}
+
+.app-container {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #343a40;
   color: white;
+  padding: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+.sidebar h2 {
+  color: white;
+  margin-bottom: 30px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.sidebar .nav-link {
+  color: #adb5bd;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.sidebar .nav-link.active {
+  color: white;
+  font-weight: bold;
+}
+
+.sidebar .nav-link i {
+  margin-right: 15px;
+}
+
+.content {
+  flex-grow: 1;
+  padding: 40px;
+  overflow-y: auto;
 }
